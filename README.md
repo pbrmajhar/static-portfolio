@@ -5,3 +5,4 @@ A responsive Japanese portfolio website for Saniji, an IT engineer specializing 
 ## Run locally
 
 Open `index.html` directly in a browser or serve the directory with any static web server.
+# static-portfolio
